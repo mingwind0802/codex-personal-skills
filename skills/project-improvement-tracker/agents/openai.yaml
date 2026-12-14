@@ -1,7 +1,7 @@
 interface:
   display_name: "项目改进记录"
-  short_description: "精简记录改进方法、实测结果与下一步，关联实现证据并保留关键历史"
-  default_prompt: "使用 $project-improvement-tracker 更新本次改进的方法、结果与决策，关联对应实现和证据，并按需整理历史。"
+  short_description: "按问题维护独立决策记录，让同一项工作能从多个模块找到"
+  default_prompt: "使用 $project-improvement-tracker 记录本次改动、前后数据和取舍，让我从相关模块都能找到同一份决定。"
 
 policy:
   allow_implicit_invocation: true

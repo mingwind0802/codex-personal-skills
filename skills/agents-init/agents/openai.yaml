@@ -1,7 +1,7 @@
 interface:
   display_name: "项目初始化"
-  short_description: "充分调查项目与多仓库关系，建立精简的工作规则、导航和产物约定"
-  default_prompt: "使用 $agents-init 充分调查当前项目，初始化或增量更新项目规则、工作区导航和必要索引。"
+  short_description: "用三至五轮简短对话确定交付目标、模块导航、操作边界和汇报方式"
+  default_prompt: "使用 $agents-init 通过 3–5 轮简短问答帮我初始化这个项目的管理方式，完成后用一条真实任务演示怎么查。"
 
 policy:
   allow_implicit_invocation: false
